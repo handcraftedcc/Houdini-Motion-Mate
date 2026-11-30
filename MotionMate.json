@@ -1,0 +1,9 @@
+{
+	"env": [
+		{
+			"MOTIONMATE": "PATH/TO/PACKAGE/MotionMate"
+		}
+	],
+	"path": "$MOTIONMATE"
+	
+}

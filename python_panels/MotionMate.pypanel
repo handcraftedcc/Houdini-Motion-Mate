@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pythonPanelDocument>
+  <!-- MotionMate: keyframe easing / utility tools. -->
+  <interface name="motionmate" label="MotionMate" icon="MISC_python" showNetworkNavigationBar="false" help_url="">
+    <script><![CDATA[
+import motionmate
+
+# Re-import the package whenever the panel is created, so edits are picked up.
+# (The panel's "Reload UI" button does the same without closing the tab.)
+motionmate.reload_modules()
+
+_panel = None
+
+def onCreateInterface():
+    global _panel
+    _panel = motionmate.create_panel()
+    return _panel
+
+def onDestroyInterface():
+    global _panel
+    _panel = None
+]]></script>
+    <includeInPaneTabMenu menu_position="0" create_separator="false"/>
+  </interface>
+</pythonPanelDocument>

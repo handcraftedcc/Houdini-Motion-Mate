@@ -1,0 +1,15 @@
+# --- dev-only folders (not needed by end users)
+/tests
+/reference
+/screenshots
+/testscenes
+/tools
+
+# --- HDA build scripts / sources (the built .hda in otls/ is what ships)
+/hda
+/scripts/hda-ui.ds
+
+# --- generated files
+__pycache__/
+*.pyc
+backup/
